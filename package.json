@@ -1,6 +1,6 @@
 {
   "name": "@runablejs/vueuse",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "private": false,
   "packageManager": "pnpm@11.19.0",
   "license": "MIT",
