@@ -1,0 +1,5 @@
+allowBuilds:
+  esbuild: true
+minimumReleaseAgeExclude:
+  - '@runablejs/cli@1.0.0-alpha.9'
+  - runable@1.0.0-alpha.9

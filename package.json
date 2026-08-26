@@ -1,0 +1,66 @@
+{
+  "name": "@runablejs/vueuse",
+  "version": "0.0.0",
+  "private": false,
+  "packageManager": "pnpm@11.19.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/runablejs/vueuse.git"
+  },
+  "homepage": "https://github.com/runablejs/vueuse#readme",
+  "bugs": {
+    "url": "https://github.com/runablejs/vueuse/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/runable.config.d.ts",
+      "import": "./dist/runable.config.js"
+    }
+  },
+  "main": "./dist/runable.config.js",
+  "module": "./dist/runable.config.js",
+  "types": "./dist/runable.config.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "tsx watch server.ts",
+    "build": "runable build",
+    "app:prepare": "runable prepare",
+    "pretest": "runable prepare",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "changeset": "changeset",
+    "version-packages": "changeset version",
+    "release": "pnpm test && pnpm typecheck && pnpm build && changeset publish"
+  },
+  "dependencies": {
+    "@vueuse/core": "^14.4.0"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^3.0.1",
+    "@runablejs/cli": "^1.0.0-alpha.9",
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.13.3",
+    "express": "^5.2.1",
+    "runable": "^1.0.0-alpha.9",
+    "tsx": "^4.23.12",
+    "typescript": "~6.0.3",
+    "vitest": "^4.1.11",
+    "vue": "^3.5.40",
+    "vue-router": "^5.2.0"
+  },
+  "peerDependencies": {
+    "vue": "^3.5.0"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
